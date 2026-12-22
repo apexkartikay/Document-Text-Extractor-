@@ -1,0 +1,13 @@
+.git
+.venv
+__pycache__
+*.pyc
+web/frontend
+web/jobs
+IDP-420/temp
+IDP-420/uploads
+IDP-420/logs
+IDP-420/data/output/temp_pages
+.env
+.env.local
+node_modules

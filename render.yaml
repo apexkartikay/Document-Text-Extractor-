@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: document-text-extractor-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: FLAGS_use_mkldnn
+        value: "0"
+      - key: PADDLE_PDX_ENABLE_MKLDNN_BYDEFAULT
+        value: "0"
+      - key: IDP_MAX_UPLOAD_MB
+        value: "50"
+      - key: IDP_JOB_RETENTION_MINUTES
+        value: "30"
