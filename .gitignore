@@ -1,0 +1,22 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Vite frontend
+web/frontend/node_modules/
+web/frontend/dist/
+
+# Runtime job artifacts & temporary files
+web/jobs/
+IDP-420/temp/
+IDP-420/uploads/
+IDP-420/logs/
+IDP-420/data/output/temp_pages/
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db

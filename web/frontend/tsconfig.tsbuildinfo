@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/downloadbar.tsx","./src/components/enginedrawer.tsx","./src/components/progressstrip.tsx","./src/components/resultworkbench.tsx","./src/components/topbar.tsx","./src/components/uploadpanel.tsx"],"version":"5.9.3"}

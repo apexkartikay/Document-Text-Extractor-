@@ -1,0 +1,728 @@
+{
+  "id": "doc_ab61e272",
+  "filename": "Screenshot 2026-10-02 103353.png",
+  "document_type": "Image OCR",
+  "metadata": {},
+  "page_count": 0,
+  "pages": [
+    {
+      "id": "page_17cff797",
+      "page_number": 1,
+      "width": 1085.0,
+      "height": 612.0,
+      "page_type": "Normal Page",
+      "reading_complexity": "Single column",
+      "document_quality": "Digitally generated",
+      "ocr_recommended": false,
+      "confidence_score": 0.75,
+      "statistics": {
+        "processing_time": 0.05600409507751465,
+        "memory_usage": 0.0,
+        "extractor": "PyMuPDF+PDFMiner Hybrid",
+        "warnings": [],
+        "errors": [],
+        "fallbacks": [],
+        "blocks": [
+          {
+            "id": "block_ece2de88",
+            "block_type": "equation",
+            "text": "\\frac{OSRM}{UNIVERSITY AP} \\frac{History of computers}{A computer is an electronic machine that accepts information (Data),} \\frac{processes it according to specific instructions, and provides the results as new}{information.} \\frac{Earliest Computer}{• Originally calculations were computed by humans, whose job title was} \\frac{computers.}{• These human computers were typically engaged in the calculation of a} \\frac{mathematical expression.}{• The calculations of this period were specialized and expensive, requiring} \\frac{years of training in mathematics.}{• The first use of the word “computer” in 1613, referring to a person who} \\frac{carried out calculations, or computations, and the word continued to be used}{in that sense until the middle of the 20th century.} CSE 204 Computer Organization and Architecture 11-09-2025 3",
+            "bbox": [
+              43.0,
+              3.0,
+              1067.0,
+              599.0
+            ],
+            "confidence": 0.75,
+            "provenance": {
+              "library": "PaddleOCR/MathReconstructor",
+              "version": "1.0",
+              "confidence": 0.75,
+              "fallback": false,
+              "fusion_matrix": {
+                "yolo": "title",
+                "pdfminer": "equation",
+                "pymupdf": "equation",
+                "font_score": 1.0,
+                "agreement_score": 0.5,
+                "bold_score": 1.0,
+                "size_heuristic_score": 0.8
+              }
+            },
+            "relationships": {
+              "parent": null,
+              "next": null,
+              "prev": null,
+              "caption_of": null,
+              "references": [],
+              "footnotes": [],
+              "contains_equations": []
+            },
+            "lines": [
+              {
+                "id": "line_62b04a0f",
+                "text": "OSRM",
+                "bbox": [
+                  953.0,
+                  3.0,
+                  1067.0,
+                  44.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9951624274253845
+                },
+                "words": []
+              },
+              {
+                "id": "line_d0e9e7dd",
+                "text": "History of computers",
+                "bbox": [
+                  320.0,
+                  27.0,
+                  745.0,
+                  72.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9998941421508789
+                },
+                "words": []
+              },
+              {
+                "id": "line_1766ccb2",
+                "text": "UNIVERSITY AP",
+                "bbox": [
+                  987.0,
+                  33.0,
+                  1062.0,
+                  47.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9997923374176025
+                },
+                "words": []
+              },
+              {
+                "id": "line_69895d10",
+                "text": "A computer is an electronic machine that accepts information (Data),",
+                "bbox": [
+                  43.0,
+                  83.0,
+                  1018.0,
+                  113.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.996724545955658
+                },
+                "words": []
+              },
+              {
+                "id": "line_89a62880",
+                "text": "processes it according to specific instructions, and provides the results as new",
+                "bbox": [
+                  45.0,
+                  116.0,
+                  1020.0,
+                  143.0
+                ],
+                "confidence": 0.99,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9943578839302063
+                },
+                "words": []
+              },
+              {
+                "id": "line_fd68a9b2",
+                "text": "information.",
+                "bbox": [
+                  43.0,
+                  145.0,
+                  191.0,
+                  172.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9999957084655762
+                },
+                "words": []
+              },
+              {
+                "id": "line_a89e8dd5",
+                "text": "Earliest Computer",
+                "bbox": [
+                  44.0,
+                  185.0,
+                  288.0,
+                  215.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9999771118164062
+                },
+                "words": []
+              },
+              {
+                "id": "line_17e2daf9",
+                "text": "• Originally calculations were computed by humans, whose job title was",
+                "bbox": [
+                  49.0,
+                  227.0,
+                  1020.0,
+                  258.0
+                ],
+                "confidence": 0.99,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9904659986495972
+                },
+                "words": []
+              },
+              {
+                "id": "line_527c3e94",
+                "text": "computers.",
+                "bbox": [
+                  63.0,
+                  260.0,
+                  204.0,
+                  287.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9999906420707703
+                },
+                "words": []
+              },
+              {
+                "id": "line_9b5e48ef",
+                "text": "• These human computers were typically engaged in the calculation of a",
+                "bbox": [
+                  48.0,
+                  298.0,
+                  1021.0,
+                  330.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9984356760978699
+                },
+                "words": []
+              },
+              {
+                "id": "line_d22c1fd7",
+                "text": "mathematical expression.",
+                "bbox": [
+                  66.0,
+                  333.0,
+                  383.0,
+                  357.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9997367262840271
+                },
+                "words": []
+              },
+              {
+                "id": "line_467b0f25",
+                "text": "• The calculations of this period were specialized and expensive, requiring",
+                "bbox": [
+                  48.0,
+                  370.0,
+                  1020.0,
+                  403.0
+                ],
+                "confidence": 0.99,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9946388006210327
+                },
+                "words": []
+              },
+              {
+                "id": "line_9b3dbe1a",
+                "text": "years of training in mathematics.",
+                "bbox": [
+                  64.0,
+                  405.0,
+                  469.0,
+                  432.0
+                ],
+                "confidence": 0.99,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.988682746887207
+                },
+                "words": []
+              },
+              {
+                "id": "line_3d8dd0fe",
+                "text": "• The first use of the word “computer” in 1613, referring to a person who",
+                "bbox": [
+                  48.0,
+                  442.0,
+                  1020.0,
+                  474.0
+                ],
+                "confidence": 0.99,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9871922135353088
+                },
+                "words": []
+              },
+              {
+                "id": "line_1a6eb7b0",
+                "text": "carried out calculations, or computations, and the word continued to be used",
+                "bbox": [
+                  65.0,
+                  476.0,
+                  1020.0,
+                  503.0
+                ],
+                "confidence": 0.99,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9917227029800415
+                },
+                "words": []
+              },
+              {
+                "id": "line_b4721530",
+                "text": "in that sense until the middle of the 20th century.",
+                "bbox": [
+                  63.0,
+                  503.0,
+                  660.0,
+                  536.0
+                ],
+                "confidence": 0.99,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9936140179634094
+                },
+                "words": []
+              },
+              {
+                "id": "line_465bdb3c",
+                "text": "CSE 204 Computer Organization and Architecture",
+                "bbox": [
+                  402.0,
+                  581.0,
+                  685.0,
+                  599.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9999841451644897
+                },
+                "words": []
+              },
+              {
+                "id": "line_125b238a",
+                "text": "11-09-2025",
+                "bbox": [
+                  66.0,
+                  582.0,
+                  137.0,
+                  599.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9999970197677612
+                },
+                "words": []
+              },
+              {
+                "id": "line_7f4358d9",
+                "text": "3",
+                "bbox": [
+                  1009.0,
+                  583.0,
+                  1022.0,
+                  598.0
+                ],
+                "confidence": 1.0,
+                "provenance": {
+                  "library": "PaddleOCR",
+                  "version": "PP-OCRv6",
+                  "confidence": 0.9999943971633911
+                },
+                "words": []
+              }
+            ],
+            "latex": "\\frac{OSRM}{UNIVERSITY AP} \\frac{History of computers}{A computer is an electronic machine that accepts information (Data),} \\frac{processes it according to specific instructions, and provides the results as new}{information.} \\frac{Earliest Computer}{• Originally calculations were computed by humans, whose job title was} \\frac{computers.}{• These human computers were typically engaged in the calculation of a} \\frac{mathematical expression.}{• The calculations of this period were specialized and expensive, requiring} \\frac{years of training in mathematics.}{• The first use of the word “computer” in 1613, referring to a person who} \\frac{carried out calculations, or computations, and the word continued to be used}{in that sense until the middle of the 20th century.} CSE 204 Computer Organization and Architecture 11-09-2025 3",
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow /></math>",
+            "symbol_tree": {
+              "type": "Expression",
+              "elements": [
+                {
+                  "type": "Fraction",
+                  "numerator": {
+                    "type": "Numerator",
+                    "value": "OSRM"
+                  },
+                  "denominator": {
+                    "type": "Denominator",
+                    "value": "UNIVERSITY AP"
+                  },
+                  "bbox": [
+                    953.0,
+                    3.0,
+                    1067.0,
+                    47.0
+                  ]
+                },
+                {
+                  "type": "Fraction",
+                  "numerator": {
+                    "type": "Numerator",
+                    "value": "History of computers"
+                  },
+                  "denominator": {
+                    "type": "Denominator",
+                    "value": "A computer is an electronic machine that accepts information (Data),"
+                  },
+                  "bbox": [
+                    43.0,
+                    27.0,
+                    1018.0,
+                    113.0
+                  ]
+                },
+                {
+                  "type": "Fraction",
+                  "numerator": {
+                    "type": "Numerator",
+                    "value": "processes it according to specific instructions, and provides the results as new"
+                  },
+                  "denominator": {
+                    "type": "Denominator",
+                    "value": "information."
+                  },
+                  "bbox": [
+                    43.0,
+                    116.0,
+                    1020.0,
+                    172.0
+                  ]
+                },
+                {
+                  "type": "Fraction",
+                  "numerator": {
+                    "type": "Numerator",
+                    "value": "Earliest Computer"
+                  },
+                  "denominator": {
+                    "type": "Denominator",
+                    "value": "• Originally calculations were computed by humans, whose job title was"
+                  },
+                  "bbox": [
+                    44.0,
+                    185.0,
+                    1020.0,
+                    258.0
+                  ]
+                },
+                {
+                  "type": "Fraction",
+                  "numerator": {
+                    "type": "Numerator",
+                    "value": "computers."
+                  },
+                  "denominator": {
+                    "type": "Denominator",
+                    "value": "• These human computers were typically engaged in the calculation of a"
+                  },
+                  "bbox": [
+                    48.0,
+                    260.0,
+                    1021.0,
+                    330.0
+                  ]
+                },
+                {
+                  "type": "Fraction",
+                  "numerator": {
+                    "type": "Numerator",
+                    "value": "mathematical expression."
+                  },
+                  "denominator": {
+                    "type": "Denominator",
+                    "value": "• The calculations of this period were specialized and expensive, requiring"
+                  },
+                  "bbox": [
+                    48.0,
+                    333.0,
+                    1020.0,
+                    403.0
+                  ]
+                },
+                {
+                  "type": "Fraction",
+                  "numerator": {
+                    "type": "Numerator",
+                    "value": "years of training in mathematics."
+                  },
+                  "denominator": {
+                    "type": "Denominator",
+                    "value": "• The first use of the word “computer” in 1613, referring to a person who"
+                  },
+                  "bbox": [
+                    48.0,
+                    405.0,
+                    1020.0,
+                    474.0
+                  ]
+                },
+                {
+                  "type": "Fraction",
+                  "numerator": {
+                    "type": "Numerator",
+                    "value": "carried out calculations, or computations, and the word continued to be used"
+                  },
+                  "denominator": {
+                    "type": "Denominator",
+                    "value": "in that sense until the middle of the 20th century."
+                  },
+                  "bbox": [
+                    63.0,
+                    476.0,
+                    1020.0,
+                    536.0
+                  ]
+                },
+                {
+                  "type": "Expression",
+                  "value": "CSE 204 Computer Organization and Architecture"
+                },
+                {
+                  "type": "Expression",
+                  "value": "11-09-2025"
+                },
+                {
+                  "type": "Expression",
+                  "value": "3"
+                }
+              ]
+            }
+          }
+        ],
+        "is_image_ocr": true,
+        "image_counts": {
+          "logos": 0,
+          "figures": 0,
+          "charts": 0,
+          "icons": 0,
+          "photos": 0,
+          "diagrams": 0
+        }
+      },
+      "sections": [],
+      "tables": [],
+      "images": [],
+      "charts": [],
+      "hyperlinks": []
+    }
+  ],
+  "chunks": [
+    {
+      "id": "chunk_1",
+      "text": "\\frac{OSRM}{UNIVERSITY AP} \\frac{History of computers}{A computer is an electronic machine that accepts information (Data),} \\frac{processes it according to specific instructions, and provides the results as new}{information.} \\frac{Earliest Computer}{• Originally calculations were computed by humans, whose job title was} \\frac{computers.}{• These human computers were typically engaged in the calculation of a} \\frac{mathematical expression.}{• The calculations of this period were specialized and expensive, requiring} \\frac{years of training in mathematics.}{• The first use of the word “computer” in 1613, referring to a person who} \\frac{carried out calculations, or computations, and the word continued to be used}{in that sense until the middle of the 20th century.} CSE 204 Computer Organization and Architecture 11-09-2025 3",
+      "page": 1,
+      "bbox": [
+        43.0,
+        3.0,
+        1067.0,
+        599.0
+      ],
+      "heading": "Main Header",
+      "parent_id": null,
+      "references": [],
+      "contains_equations": [],
+      "latex": "\\frac{OSRM}{UNIVERSITY AP} \\frac{History of computers}{A computer is an electronic machine that accepts information (Data),} \\frac{processes it according to specific instructions, and provides the results as new}{information.} \\frac{Earliest Computer}{• Originally calculations were computed by humans, whose job title was} \\frac{computers.}{• These human computers were typically engaged in the calculation of a} \\frac{mathematical expression.}{• The calculations of this period were specialized and expensive, requiring} \\frac{years of training in mathematics.}{• The first use of the word “computer” in 1613, referring to a person who} \\frac{carried out calculations, or computations, and the word continued to be used}{in that sense until the middle of the 20th century.} CSE 204 Computer Organization and Architecture 11-09-2025 3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow /></math>",
+      "embedding": [
+        8.35,
+        8.36,
+        8.37,
+        8.38,
+        8.39,
+        8.4,
+        8.41,
+        8.42,
+        8.43,
+        8.44,
+        8.45,
+        8.46,
+        8.47,
+        8.48,
+        8.49,
+        8.5,
+        8.51,
+        8.52,
+        8.53,
+        8.54,
+        8.55,
+        8.56,
+        8.57,
+        8.58,
+        8.59,
+        8.6,
+        8.61,
+        8.62,
+        8.63,
+        8.64,
+        8.65,
+        8.66
+      ]
+    }
+  ],
+  "knowledge_graph": {
+    "entities": [
+      {
+        "id": "ent_1",
+        "label": "Architecture",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_2",
+        "label": "Computer",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_3",
+        "label": "Data",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_4",
+        "label": "Earliest",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_5",
+        "label": "History",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_6",
+        "label": "OSRM",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_7",
+        "label": "Organization",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_8",
+        "label": "Originally",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_9",
+        "label": "These",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_10",
+        "label": "UNIVERSITY",
+        "type": "Entity"
+      },
+      {
+        "id": "ent_chunk_chunk_1",
+        "label": "\\frac{OSRM}{UNIVERSITY AP} \\frac{History of comput...",
+        "type": "Equation"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "ent_1",
+        "target": "ent_2",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      },
+      {
+        "source": "ent_2",
+        "target": "ent_3",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      },
+      {
+        "source": "ent_3",
+        "target": "ent_4",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      },
+      {
+        "source": "ent_4",
+        "target": "ent_5",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      },
+      {
+        "source": "ent_5",
+        "target": "ent_6",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      },
+      {
+        "source": "ent_6",
+        "target": "ent_7",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      },
+      {
+        "source": "ent_7",
+        "target": "ent_8",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      },
+      {
+        "source": "ent_8",
+        "target": "ent_9",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      },
+      {
+        "source": "ent_9",
+        "target": "ent_10",
+        "relation": "co-occurs",
+        "context": "Page 1: Main Header"
+      }
+    ]
+  }
+}
